@@ -11,11 +11,17 @@ export default function Footer() {
             <h2 className="mt-4 font-display text-4xl font-bold tracking-tight sm:text-5xl">一起做点有趣的事</h2>
           </div>
           <div className="flex flex-col gap-2 font-mono text-sm">
-            <a href="mailto:your@email.com" className="text-ink-soft transition-colors hover:text-ember">
-              your@email.com
+            <a href="mailto:wyb6688@hotmail.com" className="text-ink-soft transition-colors hover:text-ember">
+              wyb6688@hotmail.com
             </a>
             <a href="https://github.com/HubWong" target="_blank" rel="noreferrer" className="text-ink-soft transition-colors hover:text-ember">
               github.com/HubWong
+            </a>
+            <a href="https://t.me/hisenwong" target="_blank" rel="noreferrer" className="text-ink-soft transition-colors hover:text-ember">
+              t.me/hisenwong
+            </a>
+            <a href="https://x.com/wyb1988cn" target="_blank" rel="noreferrer" className="text-ink-soft transition-colors hover:text-ember">
+              x.com/wyb1988cn
             </a>
           </div>
         </div>
